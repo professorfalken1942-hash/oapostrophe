@@ -414,3 +414,36 @@ em.serif-em { font-style: italic; font-family: var(--font-display); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* ---------- Splash intro (components/Splash.tsx) ---------- */
+.splash {
+  position: fixed; inset: 0; z-index: 200; pointer-events: none;
+  background: var(--paper); display: grid; place-items: center;
+  animation: splash-lift 0.9s cubic-bezier(0.76, 0, 0.24, 1) 2.35s forwards;
+}
+.splash-inner { display: grid; justify-items: center; gap: 1.25rem; animation: splash-out 0.5s var(--ease) 2.3s forwards; }
+.splash-mark { width: clamp(96px, 18vw, 148px); height: auto; overflow: visible; }
+.splash-ring {
+  fill: none; stroke: var(--ink); stroke-width: 20;
+  stroke-dasharray: 1; stroke-dashoffset: 1; transform: rotate(-90deg); transform-origin: 50% 50%;
+  animation: splash-draw 0.85s cubic-bezier(0.65, 0, 0.35, 1) 0.15s forwards;
+}
+.splash-comma { fill: var(--ink); transform-origin: 50px 42px; transform: translateY(-46px) scale(0.4); opacity: 0;
+  animation: splash-drop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.75s forwards; }
+.splash-word { font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -0.01em; line-height: 1; display: flex; overflow: hidden; padding-bottom: 0.1em; }
+.splash-word span { display: inline-block; transform: translateY(110%); animation: splash-rise 0.55s var(--ease) forwards; }
+.splash-tag { font-size: 0.75rem; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--muted); opacity: 0; animation: splash-fade 0.6s var(--ease) 1.45s forwards; }
+
+@keyframes splash-draw { to { stroke-dashoffset: 0; } }
+@keyframes splash-drop { 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes splash-rise { to { transform: none; } }
+@keyframes splash-fade { to { opacity: 1; } }
+@keyframes splash-out { to { opacity: 0; transform: translateY(-24px); } }
+@keyframes splash-lift { to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
+
+/* While the curtain is up, hold the hero back so it arrives as the curtain lifts. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.splash-seen) .hero > .wrap { animation: rise 0.8s var(--ease) 2.6s both; }
+}
+.splash-seen .splash { display: none; }
+@media (prefers-reduced-motion: reduce) { .splash { display: none; } }

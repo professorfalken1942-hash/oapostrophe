@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Inter, DM_Serif_Display } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import Splash from "@/components/Splash";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -44,8 +45,9 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${dmSerif.variable}`}>
+    <html lang="en" className={`${inter.variable} ${dmSerif.variable}`} suppressHydrationWarning>
       <body>
+        <Splash />
         <a className="skip-link" href="#main">Skip to main content</a>
         <SiteHeader />
         <main id="main" tabIndex={-1}>{children}</main>
