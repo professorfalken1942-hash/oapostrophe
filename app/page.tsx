@@ -38,9 +38,6 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div>
             <h1 className="display" id="hero-heading">Better digital experiences. <span className="accent">Better business.</span></h1>
-            <p className="lede">
-              Based in Syracuse, NY, Oapostrophe designs and builds websites, applications and intelligent digital tools for businesses ready to grow. Senior-level expertise, direct collaboration and thoughtful execution from strategy to launch.
-            </p>
             <div className="btn-row">
               <Link href="/contact" className="btn btn--primary">Start a project</Link>
               <Link href="/work" className="btn btn--secondary">Explore our work</Link>
