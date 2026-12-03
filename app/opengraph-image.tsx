@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Oapostrophe: Enterprise-quality design. Personal attention. Independent digital studio, Syracuse, NY.";
+export const alt = "Oapostrophe: Enterprise-quality design. Personal attention.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -20,7 +20,6 @@ export default function OgImage() {
           <span style={{ fontSize: 84, lineHeight: 1.05, letterSpacing: -2 }}>Enterprise-quality design.</span>
           <span style={{ fontSize: 84, lineHeight: 1.05, letterSpacing: -2, color: "#0070ad" }}>Personal attention.</span>
         </div>
-        <span style={{ fontSize: 24, letterSpacing: 4, textTransform: "uppercase", fontFamily: "sans-serif", color: "#5f5e59" }}>Independent digital studio · Syracuse, NY</span>
       </div>
     ),
     size,

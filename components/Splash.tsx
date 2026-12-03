@@ -20,7 +20,6 @@ export default function Splash() {
               <span key={i} style={{ animationDelay: `${0.95 + i * 0.035}s` }}>{ch}</span>
             ))}
           </p>
-          <p className="splash-tag">Enterprise-quality design. Personal attention.</p>
         </div>
       </div>
     </>
