@@ -4,7 +4,7 @@ Commercial site for Oapostrophe, an independent digital studio in Syracuse, NY, 
 Goal: qualified, profitable client inquiries. Message: "Enterprise-quality design. Personal attention."
 
 - **Stack:** Next.js 16 (app router), React 19, Tailwind v4 (preflight + a few utilities), plain CSS design system, Resend
-- **Deploy:** Vercel project `oapostrophe`, CLI only: `vercel --prod --yes`. Never deploy without the founder's approval.
+- **Deploy:** Vercel project `oapostrophe`, CLI only: `vercel --prod --yes`. Commit, push and deploy after every change without asking (founder's standing instruction, 2026-12-03).
 - **Dev:** `npm run dev` (launch.json name `oapostrophe`, port 3061). Run `npm run lint && npm run build` before committing.
 
 ## Where things live
