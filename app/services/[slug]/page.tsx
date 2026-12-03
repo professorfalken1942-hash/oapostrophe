@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CtaBand, PageHead, SectionHead } from "@/components/Sections";
+import JsonLd from "@/components/JsonLd";
 import TrackView from "@/components/TrackView";
+import { breadcrumbLd, serviceLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 import { SERVICES, serviceBySlug } from "@/lib/services";
 
@@ -26,6 +28,12 @@ export default async function ServicePage({ params }: Props) {
   return (
     <>
       <TrackView event="service_viewed" params={{ service: s.slug }} />
+      <JsonLd
+        data={[
+          serviceLd({ name: s.name, description: s.metaDescription, path: `/services/${s.slug}` }),
+          breadcrumbLd([{ name: "Services", path: "/services" }, { name: s.name, path: `/services/${s.slug}` }]),
+        ]}
+      />
       <PageHead eyebrow={s.name} title={s.headline} lede={s.intro} crumbs={[{ href: "/services", label: "Services" }]} />
       <section className="section" aria-labelledby="signs">
         <div className="wrap split">

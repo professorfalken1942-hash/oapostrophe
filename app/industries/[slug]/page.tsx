@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { CtaBand, PageHead, SectionHead } from "@/components/Sections";
 import { INDUSTRIES, industryBySlug } from "@/lib/industries";
 import { serviceBySlug } from "@/lib/services";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbLd, serviceLd } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -16,7 +18,7 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const i = industryBySlug((await params).slug);
   if (!i) return {};
-  return pageMeta({ title: `${i.name} Website Design`, description: i.metaDescription, path: `/industries/${i.slug}` });
+  return pageMeta({ title: `${i.name} Website Design in Syracuse, NY`, description: i.metaDescription, path: `/industries/${i.slug}` });
 }
 
 export default async function IndustryPage({ params }: Props) {
@@ -24,6 +26,12 @@ export default async function IndustryPage({ params }: Props) {
   if (!i) notFound();
   return (
     <>
+      <JsonLd
+        data={[
+          serviceLd({ name: `Website design for ${i.name.toLowerCase()}`, description: i.metaDescription, path: `/industries/${i.slug}`, audience: i.name }),
+          breadcrumbLd([{ name: "Industries", path: "/industries" }, { name: i.name, path: `/industries/${i.slug}` }]),
+        ]}
+      />
       <PageHead eyebrow={i.name} title={i.headline} lede={i.intro} crumbs={[{ href: "/industries", label: "Industries" }]} />
       <section className="section" aria-labelledby="challenges">
         <div className="wrap">

@@ -3,7 +3,7 @@ import { CtaBand, IndustryRows, PageHead } from "@/components/Sections";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Industries: Manufacturing, Professional Services & More",
+  title: "Industries: Website Design for CNY Businesses",
   description:
     "Website design and digital experiences for manufacturers, professional and financial services firms, home services and construction, healthcare practices and technology companies.",
   path: "/industries",

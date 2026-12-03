@@ -4,6 +4,8 @@ import { Inter, DM_Serif_Display } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Splash from "@/components/Splash";
+import JsonLd from "@/components/JsonLd";
+import { AREA_SERVED, ORG_ID, PERSON_ID } from "@/lib/schema";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -16,6 +18,11 @@ export const metadata: Metadata = {
   description: SITE.description,
   applicationName: SITE.name,
   authors: [{ name: SITE.founder }],
+  // Set GOOGLE_SITE_VERIFICATION / BING_SITE_VERIFICATION in Vercel to verify Search Console and Bing Webmaster Tools.
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
+  },
 };
 
 export const viewport: Viewport = {
@@ -28,17 +35,36 @@ export const viewport: Viewport = {
 // Accurate, minimal structured data: a professional service in Syracuse with no street address published.
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: SITE.name,
-  url: SITE.url,
-  email: SITE.email,
-  logo: `${SITE.url}/logo.jpg`,
-  description: SITE.description,
-  founder: { "@type": "Person", name: SITE.founder },
-  address: { "@type": "PostalAddress", addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: "US" },
-  areaServed: [{ "@type": "AdministrativeArea", name: "Central New York" }, { "@type": "Country", name: "United States" }],
-  sameAs: [SITE.linkedin],
-  knowsAbout: ["Web design", "UX design", "Web development", "Web accessibility", "Design systems", "Business process automation"],
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": ORG_ID,
+      name: SITE.name,
+      url: SITE.url,
+      email: SITE.email,
+      logo: `${SITE.url}/logo.jpg`,
+      image: `${SITE.url}/opengraph-image`,
+      description: SITE.description,
+      slogan: SITE.tagline,
+      founder: { "@id": PERSON_ID },
+      address: { "@type": "PostalAddress", addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: "US" },
+      areaServed: AREA_SERVED,
+      priceRange: "$$",
+      sameAs: [SITE.linkedin],
+      knowsAbout: ["Web design", "UX design", "Web development", "Web accessibility", "WCAG", "Design systems", "Business process automation"],
+    },
+    {
+      "@type": "Person",
+      "@id": PERSON_ID,
+      name: SITE.founder,
+      jobTitle: "Founder, designer and developer",
+      worksFor: { "@id": ORG_ID },
+      url: `${SITE.url}/about`,
+      sameAs: [SITE.linkedin],
+      homeLocation: { "@type": "City", name: "Syracuse, NY" },
+    },
+    { "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { "@id": ORG_ID }, inLanguage: "en-US" },
+  ],
 };
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -52,7 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="main" tabIndex={-1}>{children}</main>
         <SiteFooter />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <JsonLd data={jsonLd} />
         {GA_ID && (
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />

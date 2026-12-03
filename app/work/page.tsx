@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 import { WORK } from "@/lib/work";
 
 export const metadata: Metadata = pageMeta({
-  title: "Work",
+  title: "Web Design & Development Work",
   description:
     "Selected website, product and application design and development work by Oapostrophe, an independent digital studio in Syracuse, NY.",
   path: "/work",
