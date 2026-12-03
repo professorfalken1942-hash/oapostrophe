@@ -218,7 +218,7 @@ em.serif-em { font-style: italic; font-family: var(--font-display); }
 .hero { padding-block: clamp(3.5rem, 2rem + 6vw, 7rem) var(--section); }
 .hero-grid { display: grid; gap: var(--s-6); align-items: end; }
 @media (min-width: 1000px) { .hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-6); } }
-.hero .display { max-width: 11ch; margin-top: var(--s-3); }
+.hero .display { max-width: 11ch; }
 .hero .lede { margin-top: var(--s-4); }
 .hero .btn-row { margin-top: var(--s-5); }
 

@@ -37,7 +37,6 @@ export default function Home() {
       <section className="hero" aria-labelledby="hero-heading">
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow">Independent digital studio · {SITE.city}, {SITE.region}</p>
             <h1 className="display" id="hero-heading">Better digital experiences. <span className="accent">Better business.</span></h1>
             <p className="lede">
               Oapostrophe designs and builds websites, applications and intelligent digital tools for businesses ready to grow. Senior-level expertise, direct collaboration and thoughtful execution from strategy to launch.

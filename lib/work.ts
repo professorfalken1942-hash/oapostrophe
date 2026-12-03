@@ -31,6 +31,7 @@ export const WORK: Project[] = [
       { src: "/work/pastel-services-desktop.png", alt: "Pastel services page on desktop: wedding beauty, wedding party and trial session offerings under a minimal navigation bar", w: 1544, h: 1160, frame: "desktop" },
       { src: "/work/pastel-home-phone.png", alt: "Pastel home page on a phone: 'Your most beautiful day, effortlessly yours' with a Book a Consultation button", w: 499, h: 1114, frame: "phone" },
     ],
+    link: { href: "https://pastelmakeupandstyle.com/", label: "Visit the Pastel site" },
   },
   {
     slug: "home-dashboard",
