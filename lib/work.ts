@@ -18,17 +18,17 @@ export const WORK: Project[] = [
     slug: "pastel",
     name: "Pastel Makeup & Style",
     kind: "Small-business website",
-    summary: "A booking-focused website for a luxury wedding makeup artist.",
+    summary: "A branded home for a Syracuse makeup artist: one page that routes every visitor, and a landing page that sells her course.",
     problem:
-      "A wedding makeup artist had outgrown a basic portfolio site. It showed the work but didn't help brides move from browsing to booking.",
+      "Visitors arrive from Instagram looking for different things: wedding bookings, a seasonal event or her new course for other makeup artists. One generic site was trying to serve all of them at once.",
     challenge:
-      "Keep the artist's work at the center while making the premium positioning, the services and the path to a consultation clear on a phone.",
+      "Give each audience an obvious path in a few seconds on a phone, and give the course its own look, separate from the wedding brand, without losing what makes it Pastel.",
     solution:
-      "A mobile-first Next.js site with a restrained visual system, service pages, HoneyBook booking built into the flow and a content system the artist can update herself. A dedicated page now sells her one-on-one Artist Series course.",
-    capabilities: ["Brand-led visual design", "Next.js development", "Booking integration", "Content management", "Mobile-first UX"],
-    outcome: "Designed, built and launched, and still evolving as the business adds new offerings.",
+      "A Next.js site that opens with a short logo intro and a home page of clear choices: the current event, Pastel Weddings, The Artist Series and Instagram. The Artist Series page lays out the course, dates, price, deposit policy and studio location, then sends people to the booking page to enroll.",
+    capabilities: ["Brand-led visual design", "Landing page design", "Next.js development", "Booking flow", "Mobile-first UX"],
+    outcome: "Live at pastelmakeupandstyle.com, and it changes with the business: new links and pages go up as events and offerings launch.",
     images: [
-      { src: "/work/pastel-services-desktop.png", alt: "Pastel services page on desktop: wedding beauty, wedding party and trial session offerings under a minimal navigation bar", w: 1544, h: 1160, frame: "desktop" },
+      { src: "/work/pastel-artist-series-desktop.jpg", alt: "The Artist Series page on desktop: a typewriter-style introduction to a one-to-one makeup course above a black-and-white photo of a makeup kit", w: 1440, h: 1082, frame: "desktop" },
       { src: "/work/pastel-links-phone.png", alt: "Pastel home page on a phone: the Pastel logo above buttons for New Year's Event, Pastel Weddings, The Artist Series and Instagram", w: 780, h: 1740, frame: "phone" },
     ],
     link: { href: "https://pastelmakeupandstyle.com/", label: "Visit the Pastel site" },
