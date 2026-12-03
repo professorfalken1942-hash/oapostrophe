@@ -29,7 +29,7 @@ export const WORK: Project[] = [
     outcome: "Designed, built and launched, and still evolving as the business adds new offerings.",
     images: [
       { src: "/work/pastel-services-desktop.png", alt: "Pastel services page on desktop: wedding beauty, wedding party and trial session offerings under a minimal navigation bar", w: 1544, h: 1160, frame: "desktop" },
-      { src: "/work/pastel-home-phone.png", alt: "Pastel home page on a phone: 'Your most beautiful day, effortlessly yours' with a Book a Consultation button", w: 499, h: 1114, frame: "phone" },
+      { src: "/work/pastel-links-phone.png", alt: "Pastel home page on a phone: the Pastel logo above buttons for New Year's Event, Pastel Weddings, The Artist Series and Instagram", w: 780, h: 1740, frame: "phone" },
     ],
     link: { href: "https://pastelmakeupandstyle.com/", label: "Visit the Pastel site" },
   },
