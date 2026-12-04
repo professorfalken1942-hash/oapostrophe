@@ -50,7 +50,7 @@ const jsonLd = {
       address: { "@type": "PostalAddress", addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: "US" },
       areaServed: AREA_SERVED,
       priceRange: "$$",
-      sameAs: [SITE.linkedin],
+      sameAs: [SITE.linkedin, SITE.instagram],
       knowsAbout: ["Web design", "UX design", "Web development", "Web accessibility", "WCAG", "Design systems", "Business process automation"],
     },
     {

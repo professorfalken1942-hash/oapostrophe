@@ -38,6 +38,7 @@ export default function SiteFooter() {
               <li><EmailLink /></li>
               <li>{SITE.city}, {SITE.region}</li>
               <li><a href={SITE.linkedin} rel="noopener noreferrer" target="_blank">LinkedIn <span className="sr-only">(opens in a new tab)</span></a></li>
+              <li><a href={SITE.instagram} rel="noopener noreferrer" target="_blank">Instagram <span className="sr-only">(opens in a new tab)</span></a></li>
             </ul>
           </div>
         </div>

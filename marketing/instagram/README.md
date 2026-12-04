@@ -2,17 +2,17 @@
 
 ## Set up the account (on your phone)
 
-1. Create the account in the Instagram app. Use **info@oapostrophe.com** so it's tied to the business, not your personal account.
-2. **Username:** `oapostrophe`. If it's taken, try `oapostrophe.studio` or `oapostrophe.design`.
+1. Done 2026-12-03: **@oapostrophe.studio**, signed up with info@oapostrophe.com (forwards to Gmail via IONOS).
+2. **Username:** `oapostrophe.studio` (`oapostrophe` was taken).
 3. Settings → Account type and tools → **Switch to professional account → Business**. Category: **Web Designer**. This gives you the contact buttons and insights.
 4. Contact options: show the **email** button (info@oapostrophe.com). Leave the address and phone number off.
 5. **Profile picture:** `oapostrophe-profile.png`. Instagram crops it to a circle, and the mark is sized to sit well inside.
 
 ## Profile text
 
-**Name** (this field is searchable, so it carries the keywords):
+**Name** (30-character limit; this field is searchable, so it carries the keywords):
 
-    Oapostrophe | Web Design Syracuse
+    Oapostrophe | Web Design CNY
 
 **Bio** (under the 150-character limit):
 
@@ -64,6 +64,6 @@ Post them oldest first, in this order, so the grid reads 1-2-3 from right to lef
 
 Ask Pastel before tagging her, and ask her to share it to her story.
 
-## After the account exists
+## On the site
 
-Tell Claude the handle. It will add the Instagram link to the site footer and to the structured data (`sameAs` in `app/layout.tsx`), which helps Google connect the two.
+The footer links to the account, and the business structured data lists it in `sameAs` (`SITE.instagram` in `lib/site.ts`).

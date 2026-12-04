@@ -11,6 +11,7 @@ export const SITE = {
   description:
     "Oapostrophe is an independent digital studio in Syracuse, NY. I design and build websites, applications and practical automation for businesses in Central New York and across the country.",
   linkedin: "https://www.linkedin.com/in/joseph-o-leary-976a945/",
+  instagram: "https://www.instagram.com/oapostrophe.studio/",
 } as const;
 
 export const NAV = [
