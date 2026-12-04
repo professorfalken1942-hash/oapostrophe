@@ -421,9 +421,10 @@ em.serif-em { font-style: italic; font-family: var(--font-display); }
 .splash {
   position: fixed; inset: 0; z-index: 200; pointer-events: none;
   background: var(--paper); display: grid; place-items: center;
-  animation: splash-lift 0.9s cubic-bezier(0.76, 0, 0.24, 1) 2.35s forwards;
+  clip-path: inset(0 0 0 0);
+  animation: splash-lift 1.2s cubic-bezier(0.76, 0, 0.24, 1) 2.6s forwards;
 }
-.splash-inner { display: grid; justify-items: center; gap: 1.25rem; animation: splash-out 0.5s var(--ease) 2.3s forwards; }
+.splash-inner { display: grid; justify-items: center; gap: 1.25rem; animation: splash-out 1.1s cubic-bezier(0.4, 0, 0.2, 1) 2.3s forwards; }
 .splash-mark { width: clamp(96px, 18vw, 148px); height: auto; overflow: visible; }
 .splash-ring {
   fill: none; stroke: var(--ink); stroke-width: 20;
@@ -439,7 +440,7 @@ em.serif-em { font-style: italic; font-family: var(--font-display); }
 @keyframes splash-drop { 60% { opacity: 1; } to { opacity: 1; transform: none; } }
 @keyframes splash-rise { to { transform: none; } }
 @keyframes splash-fade { to { opacity: 1; } }
-@keyframes splash-out { to { opacity: 0; transform: translateY(-24px); } }
+@keyframes splash-out { to { opacity: 0; transform: translateY(-140px); } }
 @keyframes splash-lift { to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
 
 /* While the curtain is up, hold the hero back so it arrives as the curtain lifts. */
