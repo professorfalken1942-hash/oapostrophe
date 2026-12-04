@@ -30,7 +30,7 @@ Post them oldest first, in this order, so the grid reads 1-2-3 from right to lef
 
     Oapostrophe is open.
 
-    I'm Joe O'Leary, a designer and developer in Syracuse. I design and build websites, apps and practical tools for businesses that want to look as good online as they are in person.
+    I'm Joe O'Leary, a designer and developer in Syracuse. I design and build websites, apps and practical tools for businesses across Central New York and beyond.
 
     Enterprise-quality design. Personal attention. One person, from the first conversation to launch.
 
