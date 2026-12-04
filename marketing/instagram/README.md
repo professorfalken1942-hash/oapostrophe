@@ -28,13 +28,18 @@ Post them oldest first, in this order, so the grid reads 1-2-3 from right to lef
 
 ### 1. `post-1-hello.png`
 
-    Oapostrophe is open.
+    Oapostrophe is open for business.
 
-    I'm Joe O'Leary, a designer and developer in Syracuse. I design and build websites, apps and practical tools for businesses across Central New York and beyond.
+    We design and build websites, apps and practical tools that help Central New York businesses:
 
-    Enterprise-quality design. Personal attention. One person, from the first conversation to launch.
+    → Get more of the right inquiries
+    → Explain what they do in seconds
+    → Stop losing leads between the form and the follow-up
+    → Take repetitive work off their team's plate
 
-    oapostrophe.com (link in bio)
+    Enterprise-quality design. Personal attention.
+
+    Start a project at oapostrophe.com (link in bio)
 
     #syracuse #syracuseny #cny #centralny #webdesign #smallbusiness
 
