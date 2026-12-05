@@ -38,6 +38,7 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div>
             <h1 className="display" id="hero-heading">Better digital experiences. <span className="accent">Better business.</span></h1>
+            <p className="lede">Custom websites, digital products and business automation. Designed and engineered by a senior professional with over 20 years of experience.</p>
             <div className="btn-row">
               <Link href="/contact" className="btn btn--primary">Start a project</Link>
               <Link href="/work" className="btn btn--secondary">Explore our work</Link>
